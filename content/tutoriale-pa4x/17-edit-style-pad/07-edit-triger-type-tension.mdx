@@ -1,0 +1,138 @@
+---
+title: Editarea tipului de pistă, a declanșării și a tensiunii armonice
+order: 7
+description: Editarea tipului de pistă, a declanșării și a tensiunii armonice
+category: Editare style si pad
+---
+
+Poți modifica tipul pistei, modul în care răspunde la redeclanșare și poți adăuga tensiune armonică.
+
+1. Accesează pagina **Style Record > Style Track Controls > Type/Trigger/Tension**.
+2. Apasă butonul corespunzător de pe panoul de control pentru a selecta unul dintre elementele de stil (VARIATION1 … ENDING3).
+3. Folosește parametrul **Track Type** pentru a seta tipul pistei corespunzătoare.
+
+   <figure className="my-6 text-center">
+     <img
+       src="/images/pa4x/17-ediatre-style-pad/292-1.jpg"
+       alt="Mixer partide acompaniament Korg Pa4X"
+       className="mx-auto"
+     />
+   </figure>
+   <div class="overflow-x-auto rounded-lg border border-gray-200 shadow-sm">
+     <table class="min-w-full divide-y divide-gray-200 bg-white text-left text-sm text-gray-800">
+       <thead class="bg-gray-100 text-xs font-semibold uppercase tracking-wider text-gray-700">
+         <tr>
+           <th scope="col" class="px-4 py-3">
+             Track Type
+           </th>
+           <th scope="col" class="px-4 py-3">
+             Semnificație
+           </th>
+         </tr>
+       </thead>
+       <tbody class="divide-y divide-gray-200">
+         <tr class="hover:bg-gray-50">
+           <td class="whitespace-nowrap px-4 py-3 font-medium text-gray-900">
+             Drum
+           </td>
+           <td class="px-4 py-3 leading-relaxed">
+             Pistă de tobe. Acest tip de pistă nu este transpus de secțiunea de
+             acompaniament și este folosit pentru seturi de tobe alcătuite din
+             sunete de tobe. Poate fi afectat de <strong>Drum Mapping</strong>.
+             La Pad-uri, este folosit atât pentru sunete de tobe, cât și de
+             percuție.
+           </td>
+         </tr>
+         <tr class="hover:bg-gray-50">
+           <td class="whitespace-nowrap px-4 py-3 font-medium text-gray-900">
+             Perc
+           </td>
+           <td class="px-4 py-3 leading-relaxed">
+             Pistă de percuție. Acest tip de pistă nu poate fi transpus și este
+             folosit pentru seturi de tobe alcătuite din sunete de percuție. NU
+             este afectat de <strong>Drum Mapping</strong>. (Nu este disponibil
+             la Pad-uri.)
+           </td>
+         </tr>
+         <tr class="hover:bg-gray-50">
+           <td class="whitespace-nowrap px-4 py-3 font-medium text-gray-900">
+             Bass
+           </td>
+           <td class="px-4 py-3 leading-relaxed">
+             Pistă de bas. Acest tip de pistă cântă întotdeauna fundamentala
+             atunci când se schimbă acordul.
+           </td>
+         </tr>
+         <tr class="hover:bg-gray-50">
+           <td class="whitespace-nowrap px-4 py-3 font-medium text-gray-900">
+             Acc
+           </td>
+           <td class="px-4 py-3 leading-relaxed">
+             Pistă de acompaniament. Acest tip de pistă poate fi folosit liber,
+             pentru modele de acompaniament melodice sau armonice.
+           </td>
+         </tr>
+         <tr class="hover:bg-gray-50">
+           <td class="whitespace-nowrap px-4 py-3 font-medium text-gray-900">
+             Gtr
+           </td>
+           <td class="px-4 py-3 leading-relaxed">
+             Pistă de chitară. Acest tip de pistă folosește{' '}
+             <strong>Guitar Mode</strong> pentru a crea strumming (ciupit/ritm
+             de chitară) sau arpegii.
+           </td>
+         </tr>
+       </tbody>
+     </table>
+   </div>
+   4 Folosește parametrul Trigger Mode pentru a defini modul în care pistele de
+   tip Bass și Acc sunt redeclanșate la schimbarea acordului.
+   <table class="w-full border-collapse border border-gray-300 text-left text-sm">
+     <thead>
+       <tr class="bg-gray-100">
+         <th class="border border-gray-300 px-4 py-2 font-semibold">
+           Mod de declanșare (Trigger Mode)
+         </th>
+         <th class="border border-gray-300 px-4 py-2 font-semibold">
+           Semnificație
+         </th>
+       </tr>
+     </thead>
+     <tbody>
+       <tr>
+         <td class="border border-gray-300 px-4 py-2 font-medium align-top">
+           Off
+         </td>
+         <td class="border border-gray-300 px-4 py-2 align-top">
+           De fiecare dată când cânți un acord nou, notele active se opresc.
+           Pista rămâne silențioasă până când întâlnește o notă nouă în pattern.
+         </td>
+       </tr>
+       <tr>
+         <td class="border border-gray-300 px-4 py-2 font-medium align-top">
+           Rt (Retrigger)
+         </td>
+         <td class="border border-gray-300 px-4 py-2 align-top">
+           Sunetul se oprește și se redau note noi care corespund acordului
+           recunoscut.
+         </td>
+       </tr>
+       <tr>
+         <td class="border border-gray-300 px-4 py-2 font-medium align-top">
+           Rp (Repitch)
+         </td>
+         <td class="border border-gray-300 px-4 py-2 align-top">
+           Notele noi care corespund acordului recunoscut sunt redate prin
+           modificarea înălțimii (repitch) notelor aflate deja în redare. Nu
+           există întrerupere în sunet. Funcția este foarte utilă pe pistele de
+           chitară (Guitar), bas (Bass), coarde (Strings) și suflători din alamă
+           (Brass).
+         </td>
+       </tr>
+     </tbody>
+   </table>
+
+4. Folosește caseta **Tension** pentru a face armonia acompaniamentului mai bogată și mai interesantă, prin adăugarea tensiunilor armonice. Funcția **Tension** adaugă la acompaniament note (nonă — _9th_, undecimă — _11th_ și/sau tredecimă — _13th_) pe care le-ai cântat efectiv, dar care nu sunt scrise în pattern-ul stilului.
+5. Apasă butonul **START/STOP** și cântă câteva acorduri pentru a verifica funcționarea. Selectează orice element de stil folosind butonul de pe panoul de control. Apasă din nou **START/STOP** pentru a opri redarea.
+
+{/* am ramas Editing the Style/Pad sequences .294 */}
