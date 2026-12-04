@@ -1,0 +1,166 @@
+---
+title: Editarea datelor de Velocity (Editing Velocity data)
+order: 10
+description: Editarea datelor de Velocity (Editing Velocity data)
+category: Editare style si pad
+---
+
+Poți modifica valoarea de **velocity** (dinamica) a notelor din pista selectată.
+Atunci când pe pista editată este asignat un **RX Sound**, sunetul rezultat se poate modifica, deoarece acest tip de **Sounds** este alcătuit din mai multe straturi diferite, declanșate de valori diferite de **velocity**.
+De asemenea, la un _fade-out_, nivelul poate „sări” brusc în apropierea valorii zero, deoarece valorile mici de **velocity** pot selecta un strat cu un nivel mai ridicat.
+
+1. Accesează pagina **Style/Pad Record > Style/Pad Edit > Velocity**.
+
+   <figure className="my-6 text-center">
+     <img
+       src="/images/pa4x/17-ediatre-style-pad/297-1.jpg"
+       alt="Mixer partide acompaniament Korg Pa4X"
+       className="mx-auto"
+     />
+   </figure>
+
+2. Selectează pista (Track), elementul de stil (Style Element - E) și variația de acord (Chord Variation - CV) pe care dorești să le editezi.
+
+<div className="overflow-x-auto my-4">
+  <table className="min-w-full border-collapse border border-gray-300 text-left text-sm">
+    <thead>
+      <tr className="bg-gray-100">
+        <th className="border border-gray-300 px-4 py-2 font-semibold text-gray-800">
+          Track (Pistă)
+        </th>
+        <th className="border border-gray-300 px-4 py-2 font-semibold text-gray-800">
+          Semnificație
+        </th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr className="hover:bg-gray-50">
+        <td className="border border-gray-300 px-4 py-2 font-medium text-gray-900 align-top">
+          All
+        </td>
+        <td className="border border-gray-300 px-4 py-2 text-gray-700 align-top">
+          Toate pistele sunt selectate. Va fi modificată valoarea de velocity
+          pentru toate notele din întreaga variație de acord (Chord Variation)
+          selectată.
+        </td>
+      </tr>
+      <tr className="hover:bg-gray-50">
+        <td className="border border-gray-300 px-4 py-2 font-medium text-gray-900 align-top">
+          Drum … Acc5
+        </td>
+        <td className="border border-gray-300 px-4 py-2 text-gray-700 align-top">
+          Pista selectată.
+        </td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+3.  Folosește parametrul Velocity Value pentru a alege valoarea de velocity.
+
+    <div className="overflow-x-auto my-4">
+      <table className="min-w-full border-collapse border border-gray-300 text-left text-sm">
+        <thead>
+          <tr className="bg-gray-100">
+            <th className="border border-gray-300 px-4 py-2 font-semibold text-gray-800">
+              Value (Valoare)
+            </th>
+            <th className="border border-gray-300 px-4 py-2 font-semibold text-gray-800">
+              Semnificație
+            </th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr className="hover:bg-gray-50">
+            <td className="border border-gray-300 px-4 py-2 font-medium text-gray-900 whitespace-nowrap">
+              -127 … 127
+            </td>
+            <td className="border border-gray-300 px-4 py-2 text-gray-700">
+              Valoarea de modificare a velocity (în valori MIDI)
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+4.  Dacă dorești să folosești parametrii avansați, care îți permit să selectezi o curbă de velocity și să creezi efecte de fade-in sau fade-out, bifează caseta Advanced.
+    Atunci când acest parametru este selectat, devin accesibili parametrii Intensity, Curve, Start Velocity Value și End Velocity Value.
+
+            Folosește parametrul Intensity pentru a specifica gradul în care datele de velocity vor fi ajustate către curba selectată cu ajutorul parametrului Curve.
+
+    <div className="overflow-x-auto my-4">
+      <table className="min-w-full border-collapse border border-gray-300 text-left text-sm">
+        <thead>
+          <tr className="bg-gray-100">
+            <th className="border border-gray-300 px-4 py-2 font-semibold text-gray-800">
+              Intensity (Intensitate)
+            </th>
+            <th className="border border-gray-300 px-4 py-2 font-semibold text-gray-800">
+              Semnificație
+            </th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr className="hover:bg-gray-50">
+            <td className="border border-gray-300 px-4 py-2 font-medium text-gray-900 align-top whitespace-nowrap">
+              0 … 100%
+            </td>
+            <td className="border border-gray-300 px-4 py-2 text-gray-700 align-top">
+              Valoarea de intensitate. La o setare de 0%, dinamica/viteza
+              (velocity) nu se va modifica. La o setare de 100%, dinamica/viteza
+              (velocity) va fi modificată cel mai mult.
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+- Folosește parametrul **Curve** pentru a selecta una dintre cele șase curbe și pentru a specifica modul în care va varia dinamica (**velocity**) în timp.
+
+  <figure className="my-6 text-center">
+    <img
+      src="/images/pa4x/17-ediatre-style-pad/298-1.jpg"
+      alt="Mixer partide acompaniament Korg Pa4X"
+      className="mx-auto"
+    />
+  </figure>
+
+- Folosește Start Vel. Value și End Vel. Value pentru a modifica valoarea de velocity la începutul și la sfârșitul curbei selectate.
+
+### Note de adaptare:
+
+    Termenul velocity: Păstrat în engleză (eventual explicat în contextul producției muzicale/MIDI ca dinamică sau intensitate a notei), fiind consacrat în limba română în domeniul claviaturilor și al secvențierelor.
+
+<div className="overflow-x-auto my-4">
+  <table className="min-w-full border-collapse border border-gray-300 text-left text-sm">
+    <thead>
+      <tr className="bg-gray-100">
+        <th className="border border-gray-300 px-4 py-2 font-semibold text-gray-800">
+          Intensity (Intensitate)
+        </th>
+        <th className="border border-gray-300 px-4 py-2 font-semibold text-gray-800">
+          Semnificație
+        </th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr className="hover:bg-gray-50">
+        <td className="border border-gray-300 px-4 py-2 font-medium text-gray-900 whitespace-nowrap">
+          0 … 100%
+        </td>
+        <td className="border border-gray-300 px-4 py-2 text-gray-700">
+          Modificarea dinamicii (Velocity) exprimată în procente
+        </td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+5. Folosește parametrii **Start Tick** și **End Tick** pentru a seta începutul și sfârșitul pasajului care urmează să fie editat.
+   Dacă o variație de acord (**Chord Variation**) are o lungime de patru măsuri și vrei să o selectezi în întregime, poziția **Start** va fi setată la `1.01.000`, iar **End** la `5.01.000`.
+6. Folosește parametrii **Bottom Note** și **Top Note** pentru a seta intervalul de note (clape) care va fi editat.
+   Dacă alegi aceeași notă atât pentru parametrul **Bottom**, cât și pentru **Top**, poți selecta un singur instrument de percuție dintr-un set de tobe (**Drum Kit**). Selectarea unui interval poate fi folosită și pentru a edita doar **RX Noises** (începând de la `C7`) sau doar notele obișnuite (sub `C7`).
+7. După ce ai setat diferiții parametri, atinge **Execute**.
+8. Apasă butonul **START/STOP** pentru a verifica cum funcționează. Apasă din nou **START/STOP** pentru a opri redarea.
+
+{/* am ramas Cutting out measures .299 */}

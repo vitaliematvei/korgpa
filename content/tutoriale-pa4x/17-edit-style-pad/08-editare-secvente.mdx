@@ -1,0 +1,150 @@
+---
+title: Editarea secvențelor Style/Pad
+order: 8
+description: Editarea secvențelor Style/Pad
+category: Editare style si pad
+---
+
+Poți edita datele secvențelor de tip Style/Pad în secțiunea **Style/Pad Record > Style/Pad Edit**.
+În cazul funcției **Pads**, nu poți selecta o pistă (track) sau un element de stil (Style Element) pentru editare.
+
+### Cuantizare (Quantizing)
+
+Funcția de cuantizare poate fi folosită pentru a corecta eventualele erori de sincronizare/timp apărute după înregistrare sau pentru a oferi pattern-ului un feel „groovy” (mai dinamic/ritmat).
+
+1. Accesează pagina **Style/Pad Record > Style/Pad Edit > Quantize**.
+
+<figure className="my-6 text-center">
+  <img
+    src="/images/pa4x/17-ediatre-style-pad/294-1.jpg"
+    alt="Mixer partide acompaniament Korg Pa4X"
+    className="mx-auto"
+  />
+</figure>
+
+2. Selectează pista (Track), elementul de stil (Style Element - E) și variația de acord (Chord Variation - CV) pe care dorești să le editezi.
+
+<div className="overflow-x-auto my-4">
+  <table className="min-w-full border-collapse border border-gray-300 text-left text-sm">
+    <thead>
+      <tr className="bg-gray-100">
+        <th className="border border-gray-300 px-4 py-2 font-semibold text-gray-800">
+          Track (Pistă)
+        </th>
+        <th className="border border-gray-300 px-4 py-2 font-semibold text-gray-800">
+          Semnificație
+        </th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr className="hover:bg-gray-50">
+        <td className="border border-gray-300 px-4 py-2 font-medium text-gray-900">
+          All
+        </td>
+        <td className="border border-gray-300 px-4 py-2 text-gray-700">
+          Toate pistele sunt selectate
+        </td>
+      </tr>
+      <tr className="hover:bg-gray-50">
+        <td className="border border-gray-300 px-4 py-2 font-medium text-gray-900">
+          Drum … Acc5
+        </td>
+        <td className="border border-gray-300 px-4 py-2 text-gray-700">
+          Pista selectată
+        </td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+3. Folosește meniul derulant Resolution pentru a alege rezoluția de cuantizare.
+
+<div className="overflow-x-auto my-4">
+  <table className="min-w-full border-collapse text-left text-sm">
+    <thead>
+      <tr className="bg-teal-50/70 border-y border-dotted border-teal-500">
+        <th className="border-x border-dotted border-teal-500 px-4 py-2 font-semibold text-gray-900 align-top">
+          Resolution (Rezoluție)
+        </th>
+        <th className="border-r border-dotted border-teal-500 px-4 py-2 font-semibold text-gray-900 align-top">
+          Meaning (Semnificație)
+        </th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr className="border-b border-dotted border-teal-500">
+        <td className="border-x border-dotted border-teal-500 px-4 py-3 font-medium text-gray-900 align-top whitespace-nowrap">
+           <span className="inline-flex items-center gap-1 align-middle">
+  <svg
+    viewBox="0 0 24 28"
+    className="w-4 h-5 fill-current inline-block"
+    aria-label="Notă de 1/32"
+  >
+    {/* Capul notei (oval ușor înclinat) */}
+    <ellipse cx="7.5" cy="22.5" rx="4.5" ry="3.2" transform="rotate(-20 7.5 22.5)" />
+    {/* Tija notei */}
+    <rect x="10.8" y="3" width="1.8" height="19" />
+    {/* 3 stegulețe pentru 1/32 */}
+    <path d="M12.6 3 C18 5, 20 8.5, 17.5 12.5 C18.5 9.5, 16.5 7, 12.6 6 Z" />
+    <path d="M12.6 7.5 C18 9.5, 20 13, 17.5 17 C18.5 14, 16.5 11.5, 12.6 10.5 Z" />
+    <path d="M12.6 12 C18 14, 20 17.5, 17.5 21.5 C18.5 18.5, 16.5 16, 12.6 15 Z" />
+  </svg>
+  <span>(1/32) … ♩ (1/4)</span>
+</span>
+        </td>
+        <td className="border-r border-dotted border-teal-500 px-4 py-3 text-gray-800 align-top space-y-3">
+          <p className="leading-relaxed">
+            Rezoluția grilei după înregistrare, exprimată în valori muzicale. De exemplu, dacă selectezi 1/16, toate notele sunt mutate la cea mai apropiată diviziune de 1/16. Dacă selectezi 1/8, toate notele sunt mutate la cea mai apropiată diviziune de 1/8. Un caracter „b…f” adăugat după valoare indică swing-quantization, iar „3” după valoarea de cuantizare indică triolet (triplet).
+          </p>
+
+          <div className="space-y-2 pt-1">
+            <div className="flex items-center gap-4">
+              <span className="w-32 shrink-0 text-gray-700">Fără cuantizare</span>
+              <div className="flex h-9 w-64 border-b border-gray-800">
+                <div className="flex-1 border-l border-r border-dashed border-gray-700 flex items-center justify-center">♪</div>
+                <div className="flex-1 border-r border-dashed border-gray-700"></div>
+                <div className="flex-1 border-r border-dashed border-gray-700 flex items-center justify-center">♪</div>
+                <div className="flex-1 border-r border-dashed border-gray-700"></div>
+                <div className="flex-1 border-r border-dashed border-gray-700 flex items-center justify-center">♪</div>
+                <div className="flex-1 border-r border-dashed border-gray-700"></div>
+              </div>
+            </div>
+
+            <div className="flex items-center gap-4">
+              <span className="w-32 shrink-0 text-gray-700">1/16</span>
+              <div className="flex h-9 w-64 border-b border-gray-800">
+                <div className="flex-1 border-l border-r border-gray-800"></div>
+                <div className="flex-1 border-r border-gray-800 flex items-center justify-center">♪</div>
+                <div className="flex-1 border-r border-gray-800"></div>
+                <div className="flex-1 border-r border-gray-800 flex items-center justify-center">♪</div>
+                <div className="flex-1 border-r border-gray-800"></div>
+                <div className="flex-1 border-r border-gray-800 flex items-center justify-center">♪</div>
+                <div className="flex-1 border-r border-gray-800"></div>
+              </div>
+            </div>
+
+            <div className="flex items-center gap-4">
+              <span className="w-32 shrink-0 text-gray-700">1/8</span>
+              <div className="flex h-9 w-64 border-b border-gray-800">
+                <div className="flex-1 border-l border-r border-dashed border-gray-700 flex items-center justify-start pl-0.5">♪</div>
+                <div className="flex-1 border-r border-dashed border-gray-700"></div>
+                <div className="flex-1 border-r border-dashed border-gray-700 flex items-center justify-start pl-0.5">♪</div>
+                <div className="flex-1 border-r border-dashed border-gray-700 flex items-center justify-start pl-0.5">♪</div>
+              </div>
+            </div>
+          </div>
+        </td>
+      </tr>
+    </tbody>
+
+  </table>
+</div>
+
+4. Folosește parametrii **Start Tick** și **End Tick** pentru a seta începutul și sfârșitul pasajului care urmează să fie cuantizat.
+   Dacă o variație de acord (**Chord Variation**) are o lungime de patru măsuri și vrei să o selectezi în întregime, poziția **Start** va fi setată la `1.01.000`, iar **End** la `5.01.000`.
+5. Folosește parametrii **Bottom Note** și **Top Note** pentru a seta intervalul de note (clape) care va fi editat.
+   Acești parametri sunt disponibili doar atunci când este selectată o pistă **Drum** sau **Percussion**.
+   Dacă alegi aceeași notă atât pentru parametrul **Bottom**, cât și pentru **Top**, poți selecta un singur instrument de percuție dintr-un set de tobe (**Drum Kit**).
+6. După ce ai setat diferiții parametri, atinge **Execute**.
+7. Apasă butonul **START/STOP** pentru a verifica cum funcționează.
+   Apasă din nou **START/STOP** pentru a opri redarea.

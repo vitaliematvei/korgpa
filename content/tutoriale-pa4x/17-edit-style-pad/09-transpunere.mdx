@@ -1,0 +1,97 @@
+---
+title: Transpunere (Transposing)
+order: 9
+description: Transpunere (Transposing)
+category: Editare style si pad
+---
+
+Funcția de transpunere poate fi folosită pentru a transpune pista sau pistele selectate.
+După transpunere, nu uita să reajustezi parametrul **Key/Chord** din pagina principală a modului **Style/Pad Record**.
+
+1. Accesează pagina **Style/Pad Record > Style/Pad Edit > Transpose**.
+
+   <figure className="my-6 text-center">
+     <img
+       src="/images/pa4x/17-ediatre-style-pad/295-1.jpg"
+       alt="Mixer partide acompaniament Korg Pa4X"
+       className="mx-auto"
+     />
+   </figure>
+   <div className="my-3 rounded-lg border border-gray-300 bg-white p-4 shadow-xs">
+     <p className="text-sm font-medium text-gray-900">
+       2. Selectează pista (<span className="font-semibold">Track</span>),
+       elementul de stil (
+       <span className="font-semibold">Style Element - E</span>) și variația de
+       acord (<span className="font-semibold">Chord Variation - CV</span>) pe
+       care dorești să le editezi.
+     </p>
+   </div>
+   <div className="overflow-x-auto my-4">
+     <table className="min-w-full border-collapse border border-gray-300 text-left text-sm">
+       <thead>
+         <tr className="bg-gray-100">
+           <th className="border border-gray-300 px-4 py-2 font-semibold text-gray-800">
+             Track (Pistă)
+           </th>
+           <th className="border border-gray-300 px-4 py-2 font-semibold text-gray-800">
+             Semnificație
+           </th>
+         </tr>
+       </thead>
+       <tbody>
+         <tr className="hover:bg-gray-50">
+           <td className="border border-gray-300 px-4 py-2 font-medium text-gray-900 align-top">
+             All
+           </td>
+           <td className="border border-gray-300 px-4 py-2 text-gray-700 align-top">
+             Toate pistele sunt selectate, cu excepția pistelor setate în modul
+             Drum (precum pistele Drum și Percussion). Va fi transpusă întreaga
+             variație de acord (Chord Variation) selectată.
+           </td>
+         </tr>
+         <tr className="hover:bg-gray-50">
+           <td className="border border-gray-300 px-4 py-2 font-medium text-gray-900 align-top">
+             Drum … Acc5
+           </td>
+           <td className="border border-gray-300 px-4 py-2 text-gray-700 align-top">
+             Pista selectată.
+           </td>
+         </tr>
+       </tbody>
+     </table>
+   </div>
+
+2. Folosește parametrul **Value** pentru a alege valoarea de transpunere.
+
+   <div className="overflow-x-auto my-4">
+     <table className="min-w-full border-collapse border border-gray-300 text-left text-sm">
+       <thead>
+         <tr className="bg-gray-100">
+           <th className="border border-gray-300 px-4 py-2 font-semibold text-gray-800">
+             Value (Valoare)
+           </th>
+           <th className="border border-gray-300 px-4 py-2 font-semibold text-gray-800">
+             Semnificație
+           </th>
+         </tr>
+       </thead>
+       <tbody>
+         <tr className="hover:bg-gray-50">
+           <td className="border border-gray-300 px-4 py-2 font-medium text-gray-900 whitespace-nowrap">
+             -127 … 127
+           </td>
+           <td className="border border-gray-300 px-4 py-2 text-gray-700">
+             Valoarea de transpunere (în semitonuri)
+           </td>
+         </tr>
+       </tbody>
+     </table>
+   </div>
+
+3. Folosește parametrii **Start Tick** și **End Tick** pentru a seta începutul și sfârșitul pasajului care urmează să fie transpus.
+   Dacă o variație de acord (**Chord Variation**) are o lungime de patru măsuri și vrei să o selectezi în întregime, poziția **Start** va fi setată la `1.01.000`, iar **End** la `5.01.000`.
+4. Folosește parametrii **Bottom Note** și **Top Note** pentru a seta intervalul de note (clape) care va fi editat.
+   Dacă alegi aceeași notă atât pentru parametrul **Bottom**, cât și pentru **Top**, poți selecta un singur instrument de percuție dintr-un set de tobe (**Drum Kit**). Deoarece într-un **Drum Kit** fiecare instrument este asignat unei note diferite, transpunerea unui instrument de percuție înseamnă asignarea părții respective la un alt instrument.
+   Transpunerea selectivă poate fi folosită și pentru a evita transpunerea sunetelor **RX Noises** (transpunând doar notele sub **C7**).
+5. După ce ai setat diferiții parametri, atinge **Execute**.
+6. Apasă butonul **START/STOP** pentru a verifica cum funcționează. Apasă din nou **START/STOP** pentru a opri redarea.
