@@ -1,0 +1,156 @@
+---
+title: Ștergerea datelor din măsuri (Delete)
+order: 12
+description: Ștergerea datelor din măsuri (Delete)
+category: Editare style si pad
+---
+
+Pagina **Delete** este locul unde ștergi evenimentele MIDI din **Style** (stil).
+Această funcție nu elimină măsurile din pattern.
+Pentru a elimina măsuri întregi, folosește în schimb funcția **Cut**.
+
+1. Accesează pagina **Style/Pad Record > Style/Pad Edit > Delete**.
+
+   <figure className="my-6 text-center">
+     <img
+       src="/images/pa4x/17-ediatre-style-pad/300-1.jpg"
+       alt="Mixer partide acompaniament Korg Pa4X"
+       className="mx-auto"
+     />
+   </figure>
+
+2. Selectează Track, Style Element (E) și Chord Variation (CV) pentru editare.
+
+   <div class="overflow-x-auto rounded-lg border border-neutral-200 dark:border-neutral-800">
+     <table class="min-w-full border-collapse text-left text-sm">
+       <thead class="bg-neutral-100 text-neutral-900 dark:bg-neutral-900 dark:text-neutral-100">
+         <tr>
+           <th
+             scope="col"
+             class="border-b border-neutral-200 px-4 py-3 font-semibold dark:border-neutral-800"
+           >
+             Track
+           </th>
+           <th
+             scope="col"
+             class="border-b border-neutral-200 px-4 py-3 font-semibold dark:border-neutral-800"
+           >
+             Semnificație
+           </th>
+         </tr>
+       </thead>
+       <tbody class="divide-y divide-neutral-200 bg-white text-neutral-700 dark:divide-neutral-800 dark:bg-neutral-950 dark:text-neutral-300">
+         <tr class="hover:bg-neutral-50 dark:hover:bg-neutral-900/60">
+           <td class="px-4 py-3 font-medium text-neutral-900 dark:text-neutral-100">
+             All
+           </td>
+           <td class="px-4 py-3">
+             Toate pistele selectate. După ștergere, Chord Variation selectat va
+             rămâne gol.
+           </td>
+         </tr>
+         <tr class="hover:bg-neutral-50 dark:hover:bg-neutral-900/60">
+           <td class="px-4 py-3 font-medium text-neutral-900 dark:text-neutral-100">
+             Drum … Acc5
+           </td>
+           <td class="px-4 py-3">Pista selectată.</td>
+         </tr>
+       </tbody>
+     </table>
+   </div>
+
+3. Folosește meniul pop-up **Event** pentru a alege tipul de eveniment pe care vrei să îl ștergi.
+
+   <div class="overflow-x-auto rounded-lg border border-neutral-200 dark:border-neutral-800">
+     <table class="min-w-full border-collapse text-left text-sm">
+       <thead class="bg-neutral-100 text-neutral-900 dark:bg-neutral-900 dark:text-neutral-100">
+         <tr>
+           <th
+             scope="col"
+             class="border-b border-neutral-200 px-4 py-3 font-semibold dark:border-neutral-800"
+           >
+             Event
+           </th>
+           <th
+             scope="col"
+             class="border-b border-neutral-200 px-4 py-3 font-semibold dark:border-neutral-800"
+           >
+             Semnificație
+           </th>
+         </tr>
+       </thead>
+       <tbody class="divide-y divide-neutral-200 bg-white text-neutral-700 dark:divide-neutral-800 dark:bg-neutral-950 dark:text-neutral-300">
+         <tr class="hover:bg-neutral-50 dark:hover:bg-neutral-900/60">
+           <td class="px-4 py-3 font-medium text-neutral-900 dark:text-neutral-100">
+             All
+           </td>
+           <td class="px-4 py-3">
+             Toate evenimentele. Măsurile nu sunt eliminate din Chord Variation.
+           </td>
+         </tr>
+         <tr class="hover:bg-neutral-50 dark:hover:bg-neutral-900/60">
+           <td class="px-4 py-3 font-medium text-neutral-900 dark:text-neutral-100">
+             Note
+           </td>
+           <td class="px-4 py-3">Toate notele din intervalul selectat.</td>
+         </tr>
+         <tr class="hover:bg-neutral-50 dark:hover:bg-neutral-900/60">
+           <td class="px-4 py-3 font-medium text-neutral-900 dark:text-neutral-100">
+             Dup.Note
+           </td>
+           <td class="px-4 py-3">
+             Toate notele duplicate. Când apar două note cu aceeași înălțime
+             (pitch) pe același tick, este ștearsă cea cu velocity cel mai mic.
+           </td>
+         </tr>
+         <tr class="hover:bg-neutral-50 dark:hover:bg-neutral-900/60">
+           <td class="px-4 py-3 font-medium text-neutral-900 dark:text-neutral-100">
+             After Touch
+           </td>
+           <td class="px-4 py-3">Evenimente After Touch.</td>
+         </tr>
+         <tr class="hover:bg-neutral-50 dark:hover:bg-neutral-900/60">
+           <td class="px-4 py-3 font-medium text-neutral-900 dark:text-neutral-100">
+             Pitch Bend
+           </td>
+           <td class="px-4 py-3">Evenimente Pitch Bend.</td>
+         </tr>
+         <tr class="hover:bg-neutral-50 dark:hover:bg-neutral-900/60">
+           <td class="px-4 py-3 font-medium text-neutral-900 dark:text-neutral-100">
+             Prog.Change
+           </td>
+           <td class="px-4 py-3">
+             Evenimente Program Change, excluzând Control Change #00 (Bank
+             Select MSB) și #32 (Bank Select LSB) grupate. Acest tip de date
+             este eliminat automat în timpul înregistrării.
+           </td>
+         </tr>
+         <tr class="hover:bg-neutral-50 dark:hover:bg-neutral-900/60">
+           <td class="px-4 py-3 font-medium text-neutral-900 dark:text-neutral-100">
+             Ctl.Change
+           </td>
+           <td class="px-4 py-3">
+             Toate evenimentele Control Change, de exemplu Bank Select,
+             Modulation, Damper, Soft Pedal…
+           </td>
+         </tr>
+         <tr class="hover:bg-neutral-50 dark:hover:bg-neutral-900/60">
+           <td class="px-4 py-3 font-medium text-neutral-900 dark:text-neutral-100">
+             CC00/32 … CC127
+           </td>
+           <td class="px-4 py-3">
+             Evenimente Control Change individuale. Numerele duble Control
+             Change (precum 00/32) sunt perechi MSB/LSB. Unele date CC sunt
+             eliminate automat în timpul înregistrării.
+           </td>
+         </tr>
+       </tbody>
+     </table>
+   </div>
+
+4. Folosește parametrii **Start Tick** și **End Tick** pentru a seta începutul și sfârșitul pasajului de șters.
+   Dacă o variație de acord (**Chord Variation**) are lungimea de patru măsuri și vrei să o selectezi în întregime, **Start** va fi poziționat la **1.01.000**, iar **End** la **5.01.000**.
+5. Folosește parametrii **Bottom Note** și **Top Note** pentru a seta intervalul de clape de editat.
+   Acești parametri sunt disponibili doar când este selectată opțiunea **All** sau **Note**. Dacă alegi aceeași notă atât pentru **Bottom**, cât și pentru **Top**, poți selecta un singur instrument de percuție dintr-un **Drum Kit**. Selectarea unui interval poate fi folosită și pentru a edita doar **RX Noises** (de la **C7** în sus) sau doar notele obișnuite (sub **C7**).
+6. După ce ai setat parametrii, apasă pe **Execute**.
+7. Apasă butonul **START/STOP** pentru a verifica rezultatul. Apasă **START/STOP** din nou pentru a opri redarea.
