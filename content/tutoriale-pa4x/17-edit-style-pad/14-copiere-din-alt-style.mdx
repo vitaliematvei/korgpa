@@ -1,0 +1,113 @@
+---
+title: Copierea dintr-un stil (Style)
+order: 14
+description: Copierea dintr-un stil (Style)
+category: Editare style si pad
+---
+
+Puteți copia o pistă (Track), o variație de acord (Chord Variation) sau un element de stil (Style Element) din același stil sau dintr-un stil diferit.
+Atenție: copierea va suprascrie toate datele existente la destinație.
+
+---
+
+1. Accesați pagina Style/Pad Record
+
+   <figure className="my-6 text-center">
+     <img
+       src="/images/pa4x/17-ediatre-style-pad/303-1.jpg"
+       alt="Mixer partide acompaniament Korg Pa4X"
+       className="mx-auto"
+     />
+   </figure>
+
+2. Folosiți parametrul From Style (Stil sursă) pentru a alege stilul din care copiați.
+   Atingeți butonul Select pentru a deschide fereastra Style Select și selectați de acolo stilul sursă.
+   Atingeți butonul Current pentru a selecta stilul curent ca sursă de copiere.
+
+3. Folosiți meniul derulant From E/CV pentru a alege elementul de stil (Style Element - E) și variația de acord (Chord Variation - CV) sursă, iar meniul derulant To E/CV pentru a alege destinația.
+   <div class="overflow-x-auto rounded-lg border border-gray-200 shadow-sm">
+     <table class="min-w-full divide-y divide-gray-200 text-left text-sm">
+       <thead class="bg-gray-50 font-semibold text-gray-900">
+         <tr>
+           <th scope="col" class="px-4 py-3">
+             E/CV
+           </th>
+           <th scope="col" class="px-4 py-3">
+             Semnificație
+           </th>
+         </tr>
+       </thead>
+       <tbody class="divide-y divide-gray-200 bg-white text-gray-700">
+         <tr>
+           <td class="whitespace-nowrap px-4 py-3 font-medium text-gray-900">
+             All
+           </td>
+           <td class="px-4 py-3">
+             Toate elementele de stil (Style Elements), adică întregul stil
+             (Style). Nu puteți modifica destinația, aceasta fiind setată
+             automat pe <span class="font-semibold text-gray-900">All</span>.
+           </td>
+         </tr>
+         <tr>
+           <td class="whitespace-nowrap px-4 py-3 font-medium text-gray-900">
+             Var1 … End2
+           </td>
+           <td class="px-4 py-3">Un singur element de stil (Style Element).</td>
+         </tr>
+         <tr>
+           <td class="whitespace-nowrap px-4 py-3 font-medium text-gray-900">
+             V1-CV1 … CI-CV2
+           </td>
+           <td class="px-4 py-3">
+             O singură variație de acord (Chord Variation).
+           </td>
+         </tr>
+       </tbody>
+     </table>
+   </div>
+   Din cauza structurii diferite, puteți copia doar peste elemente de stil
+   (**Style Elements**) similare, de exemplu dintr-o variație (**Variation**) în
+   altă variație.
+
+**4** Folosiți meniul derulant **From Track** pentru a alege pista sursă, iar meniul derulant **To Track** pentru a alege destinația.
+
+<div class="overflow-x-auto my-4">
+  <table class="min-w-full border-collapse border border-gray-300 text-left text-sm">
+    <thead class="bg-gray-100">
+      <tr>
+        <th class="border border-gray-300 px-4 py-2 font-semibold text-gray-900">
+          Track (Pistă)
+        </th>
+        <th class="border border-gray-300 px-4 py-2 font-semibold text-gray-900">
+          Semnificație
+        </th>
+      </tr>
+    </thead>
+    <tbody class="divide-y divide-gray-200 bg-white">
+      <tr>
+        <td class="border border-gray-300 px-4 py-2 font-medium text-gray-900">
+          All
+        </td>
+        <td class="border border-gray-300 px-4 py-2 text-gray-700">
+          Toate pistele din stilul (Style), elementul de stil (Style Element)
+          sau variația de acord (Chord Variation) selectate.
+        </td>
+      </tr>
+      <tr>
+        <td class="border border-gray-300 px-4 py-2 font-medium text-gray-900">
+          Drum … Acc5
+        </td>
+        <td class="border border-gray-300 px-4 py-2 text-gray-700">
+          O singură pistă din stilul (Style), elementul de stil (Style Element)
+          sau variația de acord (Chord Variation) selectate.
+        </td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+5. După ce ați setat diferiții parametri, atingeți **Execute**. Când copiați
+peste o variație de acord existentă (**Chord Variation**), datele **Program
+Change** nu se copiază, pentru a păstra neschimbate sunetele (**Sounds**)
+originale ale acelei variații de acord. Dacă copiați un element de stil (**Style
+Element**) complet (**Var1**, **End1**… etc.), se copiază și mesajele/datele
+**Program Change**.
