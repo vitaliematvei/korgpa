@@ -1,0 +1,268 @@
+---
+title: Procedura Event Edit
+order: 17
+description: Procedura Event Edit
+category: Editare style si pad
+---
+
+Aceasta este procedura generală pentru editarea evenimentelor MIDI (_Event Edit_) pe un Style sau Pad.
+
+### 1. Alegerea Style-ului sau Pad-ului și intrarea în modul de editare
+
+1. **Intră în modul de înregistrare din Style Play:**
+   Din modul **Style Play**, apasă butonul **RECORD** și alege opțiunea dorită (crearea sau editarea unui **Style** ori **Pad**).
+
+2. **Selectează Style Element și Chord Variation:**
+   Pe pagina **Style/Pad Record > Main**, alege **Style Element** (doar pentru _Style_) și **Chord Variation** pe care vrei să le modifici.
+
+3. **Deschide pagina Event Edit:**
+   Navighează la **Style/Pad Record > Event Edit > Event Edit**.
+
+### 2. Ascultarea pattern-urilor
+
+- Apasă butonul **START/STOP** pentru a asculta **Chord Variation** selectată.
+- Apasă din nou **START/STOP** pentru a opri redarea.
+
+### 3. Filtrarea evenimentelor afișate
+
+- Mergi la **Style/Pad Record > Event Edit > Filter** pentru a selecta tipurile de evenimente pe care vrei să le ascunzi și să cureți lista afișată.
+  <figure className="my-6 text-center">
+    <img
+      src="/images/pa4x/17-ediatre-style-pad/306-1.jpg"
+      alt="Mixer partide acompaniament Korg Pa4X"
+      className="mx-auto"
+    />
+  </figure>
+
+<div class="w-full overflow-x-auto rounded-lg border border-teal-500/40 bg-slate-900 text-slate-100">
+  <table class="w-full border-collapse text-left text-sm">
+    <thead>
+      <tr class="bg-teal-950/70 text-teal-200">
+        <th class="border border-teal-500/40 px-3.5 py-2.5 font-semibold">
+          Filter
+        </th>
+        <th class="border border-teal-500/40 px-3.5 py-2.5 font-semibold">
+          Semnificație
+        </th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td class="border border-teal-500/40 px-3.5 py-2 align-top font-medium">
+          Note/RX Noise
+        </td>
+        <td class="border border-teal-500/40 px-3.5 py-2 align-top">
+          Note și zgomote RX (*RX Noises*).
+        </td>
+      </tr>
+      <tr>
+        <td class="border border-teal-500/40 px-3.5 py-2 align-top font-medium">
+          Program
+        </td>
+        <td class="border border-teal-500/40 px-3.5 py-2 align-top">
+          Schimbări de program (*Program Change*).
+        </td>
+      </tr>
+      <tr>
+        <td class="border border-teal-500/40 px-3.5 py-2 align-top font-medium">
+          Control
+        </td>
+        <td class="border border-teal-500/40 px-3.5 py-2 align-top">
+          <p class="mb-2.5">
+            Evenimente de tip *Control Change*. În cazul *Style*-urilor sunt
+            permise doar următoarele numere *Control Change*.
+          </p>
+          <div class="overflow-x-auto">
+            <table class="w-full border-collapse text-left text-sm">
+              <thead>
+                <tr class="bg-slate-800/90 text-slate-200">
+                  <th class="border border-teal-500/40 px-3 py-2 font-semibold">
+                    Funcție de control
+                  </th>
+                  <th class="border border-teal-500/40 px-3 py-2 text-center font-semibold">
+                    CC#
+                  </th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td class="border border-teal-500/40 px-3 py-1.5">
+                    Modulation 1
+                  </td>
+                  <td class="border border-teal-500/40 px-3 py-1.5 text-center font-mono">
+                    1
+                  </td>
+                </tr>
+                <tr>
+                  <td class="border border-teal-500/40 px-3 py-1.5">
+                    Modulation 2
+                  </td>
+                  <td class="border border-teal-500/40 px-3 py-1.5 text-center font-mono">
+                    2
+                  </td>
+                </tr>
+                <tr>
+                  <td class="border border-teal-500/40 px-3 py-1.5">Pan</td>
+                  <td class="border border-teal-500/40 px-3 py-1.5 text-center font-mono">
+                    10
+                  </td>
+                </tr>
+                <tr>
+                  <td class="border border-teal-500/40 px-3 py-1.5">
+                    Expression<sup>(a)</sup>
+                  </td>
+                  <td class="border border-teal-500/40 px-3 py-1.5 text-center font-mono">
+                    11
+                  </td>
+                </tr>
+                <tr>
+                  <td class="border border-teal-500/40 px-3 py-1.5">CC#12</td>
+                  <td class="border border-teal-500/40 px-3 py-1.5 text-center font-mono">
+                    12
+                  </td>
+                </tr>
+                <tr>
+                  <td class="border border-teal-500/40 px-3 py-1.5">CC#13</td>
+                  <td class="border border-teal-500/40 px-3 py-1.5 text-center font-mono">
+                    13
+                  </td>
+                </tr>
+                <tr>
+                  <td class="border border-teal-500/40 px-3 py-1.5">Ribbon</td>
+                  <td class="border border-teal-500/40 px-3 py-1.5 text-center font-mono">
+                    16
+                  </td>
+                </tr>
+                <tr>
+                  <td class="border border-teal-500/40 px-3 py-1.5">Damper</td>
+                  <td class="border border-teal-500/40 px-3 py-1.5 text-center font-mono">
+                    64
+                  </td>
+                </tr>
+                <tr>
+                  <td class="border border-teal-500/40 px-3 py-1.5">
+                    Filter Resonance
+                  </td>
+                  <td class="border border-teal-500/40 px-3 py-1.5 text-center font-mono">
+                    71
+                  </td>
+                </tr>
+                <tr>
+                  <td class="border border-teal-500/40 px-3 py-1.5">
+                    Low Pass Filter Cutoff
+                  </td>
+                  <td class="border border-teal-500/40 px-3 py-1.5 text-center font-mono">
+                    74
+                  </td>
+                </tr>
+                <tr>
+                  <td class="border border-teal-500/40 px-3 py-1.5">
+                    Sound Controller 1 (CC#80)
+                  </td>
+                  <td class="border border-teal-500/40 px-3 py-1.5 text-center font-mono">
+                    80
+                  </td>
+                </tr>
+                <tr>
+                  <td class="border border-teal-500/40 px-3 py-1.5">
+                    Sound Controller 2 (CC#81)
+                  </td>
+                  <td class="border border-teal-500/40 px-3 py-1.5 text-center font-mono">
+                    81
+                  </td>
+                </tr>
+                <tr>
+                  <td class="border border-teal-500/40 px-3 py-1.5">CC#82</td>
+                  <td class="border border-teal-500/40 px-3 py-1.5 text-center font-mono">
+                    82
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="mt-2.5 text-xs leading-relaxed text-slate-300">
+            (a). Evenimentele *Expression* nu pot fi inserate la poziția de
+            început (001.01.000). O valoare *Expression* se află deja printre
+            parametrii impliciți de tip *header* ai elementului de *Style* sau
+            *Pad*.
+          </p>
+        </td>
+      </tr>
+      <tr>
+        <td class="border border-teal-500/40 px-3.5 py-2 align-top font-medium">
+          Tempo/Meter
+        </td>
+        <td class="border border-teal-500/40 px-3.5 py-2 align-top">
+          Modificări de tempo și măsură (*time signature*), doar pe *Master
+          Track*.
+        </td>
+      </tr>
+      <tr>
+        <td class="border border-teal-500/40 px-3.5 py-2 align-top font-medium">
+          Pitch Bend
+        </td>
+        <td class="border border-teal-500/40 px-3.5 py-2 align-top">
+          Evenimente *Pitch Bend*.
+        </td>
+      </tr>
+      <tr>
+        <td class="border border-teal-500/40 px-3.5 py-2 align-top font-medium">
+          Pa Controls
+        </td>
+        <td class="border border-teal-500/40 px-3.5 py-2 align-top">
+          Mesaje exclusive instrumentelor din seria Pa.
+        </td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+## Editarea evenimentelor
+
+1. **Revino la pagina Event Edit:**
+   Întoarce-te la pagina **Style/Pad Record > Event Edit > Event Edit**.
+
+2. **Selectează pista de editat:**
+   Folosește meniul pop-up **Track** pentru a alege pista (_track_) pe care vrei să o editezi în cadrul unui _Style_. Pentru _Pad_, pista este deja selectată.
+
+Pe ecran va apărea lista evenimentelor din pista aleasă (în interiorul _Chord Variation_ selectate). Unele evenimente de la începutul _Chord Variation_-urilor, precum și evenimentul **EndOfTrk** (care marchează punctul de final), nu pot fi editate și apar estompate (_dimmed_).
+
+3. **Parcurge lista de evenimente:**
+   Derulează prin evenimentele afișate folosind bara de derulare (_scrollbar_).
+
+4. Atinge evenimentul pe care vrei să-l modifici și editează-l.
+   <figure className="my-6 text-center">
+     <img
+       src="/images/pa4x/17-ediatre-style-pad/308-1.jpg"
+       alt="Mixer partide acompaniament Korg Pa4X"
+       className="mx-auto"
+     />
+   </figure>
+
+### Modificarea parametrilor unui eveniment
+
+- Selectează **M** (_Measure_) și folosește comenzile **VALUE** pentru a schimba poziția evenimentului.
+- Selectează parametrul **Type** și folosește **VALUE** pentru a modifica tipul evenimentului.
+- Selectează parametrii **Value 1** și **Value 2** și folosește comenzile **VALUE** pentru a-i edita. În cazul valorilor numerice, poți atinge câmpul de două ori pentru a deschide tastatura numerică.
+- Dacă este selectat un eveniment de tip _Note_, selectează parametrul **D** (_Duration/Length_ – durată/lungime) și folosește comenzile **VALUE** pentru a schimba lungimea evenimentului.
+
+### Salt către o altă măsură (_Jump to a different measure_)
+
+1. Atinge butonul **Go Meas.** pentru a merge la o altă măsură. Va apărea fereastra de dialog **Go To Measure**.
+2. Introdu măsura țintă și atinge **OK** pentru a confirma. Va fi selectat primul eveniment disponibil din măsura respectivă.
+
+### Inserarea evenimentelor (_Insert events_)
+
+- Atinge butonul **Insert** pentru a insera un eveniment la poziția curentă (**M**). Se va insera un eveniment de tip _Note_ cu valori implicite.
+
+### Ștergerea evenimentelor (_Delete events_)
+
+- Selectează un eveniment, apoi atinge butonul **Delete** pentru a-l șterge.
+
+### Editarea altor piste (_Edit other tracks_)
+
+- Când ai terminat editarea pistei curente, selectează o altă pistă (_track_) pentru a o modifica.
+
+### Ieșirea din Event Edit (_Exit Event Edit_)
+
+- Când ai încheiat editarea _Chord Variation_ selectate, apasă butonul **EXIT** pentru a reveni la una dintre paginile **Style Record > Record**, apoi alege o altă _Chord Variation_ pe care vrei să o editezi.
