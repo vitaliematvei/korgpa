@@ -1,0 +1,205 @@
+---
+title: Importarea unui fișier Standard MIDI într-o Variație de Acord (Chord Variation)
+order: 19
+description: Importarea unui fișier Standard MIDI într-o Variație de Acord (Chord Variation)
+category: Editare style si pad
+---
+
+Poți importa fișiere Standard MIDI (SMF) create în secvențiatorul tău extern preferat și le poți transforma într-o **Chord Variation** (Variație de Acord).
+
+### Pregătirea fișierului MID
+
+Fișierul Standard MIDI care urmează să fie importat trebuie programat ca și cum ar fi una dintre variațiile de acord (Chord Variations) ale modelului Pa4X.
+Iată regulile.
+
+### Importarea parametrilor de Style Element / Chord Variation
+
+La importarea unui SMF, sunt recunoscuți parametri precum **CV Length**, **Meter**, **Tempo Changes**, **Program Changes** și **Expression**.
+
+- **Lungimea variației de acord (Chord Variation)** este aceeași cu cea a fișierului SMF importat. Poți modifica lungimea schimbând valoarea parametrului **CV Length** din pagina **Style/Pad Record > Main**.
+- **Key/Chord**, **Chord Table**, **Expression** și orice alt parametru al elementului de stil (**Style Element**) trebuie programate manual în paginile corespunzătoare din **Style/Pad Record**.
+- **Tempo-ul inițial** și **volumul fiecărui track** trebuie programate ca date **Style Settings**, apoi salvate în **Style Settings**.
+- **Schimbarea de măsură (Meter / Time Signature Change)** nu este permisă și, prin urmare, nu este recunoscută.
+
+## Evenimente MIDI (MIDI events)
+
+La import, sunt preluate doar evenimentele permise la înregistrare (conform tabelului).
+Anumiți controllere sunt resetate la finalul pattern-ului.
+
+<div className="overflow-x-auto rounded-lg border border-neutral-200 dark:border-neutral-800 my-4">
+  <table className="min-w-full divide-y divide-neutral-200 dark:divide-neutral-800 text-sm text-left">
+    <thead className="bg-neutral-100 dark:bg-neutral-900 text-neutral-900 dark:text-neutral-100 font-semibold">
+      <tr>
+        <th scope="col" className="px-4 py-3">
+          Date MIDI înregistrate
+        </th>
+        <th scope="col" className="px-4 py-3 text-center">
+          CC#
+        </th>
+      </tr>
+    </thead>
+    <tbody className="divide-y divide-neutral-200 dark:divide-neutral-800 bg-white dark:bg-neutral-950 text-neutral-800 dark:text-neutral-200">
+      <tr className="hover:bg-neutral-50 dark:hover:bg-neutral-900/60">
+        <td className="px-4 py-2.5">Note On</td>
+        <td className="px-4 py-2.5 text-center font-mono"></td>
+      </tr>
+      <tr className="hover:bg-neutral-50 dark:hover:bg-neutral-900/60">
+        <td className="px-4 py-2.5">RX Noise On</td>
+        <td className="px-4 py-2.5 text-center font-mono"></td>
+      </tr>
+      <tr className="hover:bg-neutral-50 dark:hover:bg-neutral-900/60">
+        <td className="px-4 py-2.5">Pitch Bend</td>
+        <td className="px-4 py-2.5 text-center font-mono"></td>
+      </tr>
+      <tr className="hover:bg-neutral-50 dark:hover:bg-neutral-900/60">
+        <td className="px-4 py-2.5">Channel After Touch</td>
+        <td className="px-4 py-2.5 text-center font-mono"></td>
+      </tr>
+      <tr className="hover:bg-neutral-50 dark:hover:bg-neutral-900/60">
+        <td className="px-4 py-2.5">Modulație</td>
+        <td className="px-4 py-2.5 text-center font-mono">01</td>
+      </tr>
+      <tr className="hover:bg-neutral-50 dark:hover:bg-neutral-900/60">
+        <td className="px-4 py-2.5">Respirație (Breath)</td>
+        <td className="px-4 py-2.5 text-center font-mono">02</td>
+      </tr>
+      <tr className="hover:bg-neutral-50 dark:hover:bg-neutral-900/60">
+        <td className="px-4 py-2.5">Panoramare (Pan)</td>
+        <td className="px-4 py-2.5 text-center font-mono">10</td>
+      </tr>
+      <tr className="hover:bg-neutral-50 dark:hover:bg-neutral-900/60">
+        <td className="px-4 py-2.5">Expresie (Expression)</td>
+        <td className="px-4 py-2.5 text-center font-mono">11</td>
+      </tr>
+      <tr className="hover:bg-neutral-50 dark:hover:bg-neutral-900/60">
+        <td className="px-4 py-2.5">CC#12</td>
+        <td className="px-4 py-2.5 text-center font-mono">12</td>
+      </tr>
+      <tr className="hover:bg-neutral-50 dark:hover:bg-neutral-900/60">
+        <td className="px-4 py-2.5">CC#13</td>
+        <td className="px-4 py-2.5 text-center font-mono">13</td>
+      </tr>
+      <tr className="hover:bg-neutral-50 dark:hover:bg-neutral-900/60">
+        <td className="px-4 py-2.5">Ribbon</td>
+        <td className="px-4 py-2.5 text-center font-mono">16</td>
+      </tr>
+      <tr className="hover:bg-neutral-50 dark:hover:bg-neutral-900/60">
+        <td className="px-4 py-2.5">Damper (Hold 1)</td>
+        <td className="px-4 py-2.5 text-center font-mono">64</td>
+      </tr>
+      <tr className="hover:bg-neutral-50 dark:hover:bg-neutral-900/60">
+        <td className="px-4 py-2.5">
+          Rezonanță filtru (Filter Resonance / Harmonic Content)
+        </td>
+        <td className="px-4 py-2.5 text-center font-mono">71</td>
+      </tr>
+      <tr className="hover:bg-neutral-50 dark:hover:bg-neutral-900/60">
+        <td className="px-4 py-2.5">
+          Frecvență de tăiere filtru trece-jos (Low Pass Filter Cutoff /
+          Brightness)
+        </td>
+        <td className="px-4 py-2.5 text-center font-mono">74</td>
+      </tr>
+      <tr className="hover:bg-neutral-50 dark:hover:bg-neutral-900/60">
+        <td className="px-4 py-2.5">CC#80 (Sound Controller 1)</td>
+        <td className="px-4 py-2.5 text-center font-mono">80</td>
+      </tr>
+      <tr className="hover:bg-neutral-50 dark:hover:bg-neutral-900/60">
+        <td className="px-4 py-2.5">CC#81 (Sound Controller 2)</td>
+        <td className="px-4 py-2.5 text-center font-mono">81</td>
+      </tr>
+      <tr className="hover:bg-neutral-50 dark:hover:bg-neutral-900/60">
+        <td className="px-4 py-2.5">CC#82 (General Purpose #7)</td>
+        <td className="px-4 py-2.5 text-center font-mono">82</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+---
+
+## Sunete (Sounds)
+
+Sunetele alocate fiecărui track sunt importate dacă mesajele **Program Change**, **Bank Select MSB** și **Bank Select LSB** se află pe primul _tick_ al fișierului SMF. Acestea devin sunetele „originale” (**original Sounds**) ale elementului de stil (**Style Element**), accesibile din pagina **Style Record > Main** sau din **Style Record > Element Track Controls > Expression**. Aceste date reprezintă și sunetul track-ului **Pad**.
+
+Sunetele respective pot fi suprascrise de sunetele alocate în **Style Settings**, atunci când opțiunea **Original Sound Set** din secțiunea **Style Play > Main > Volume** (cu track-urile de acompaniament afișate) nu este bifată.
+
+## Lungimea notelor (Note length)
+
+Dacă o notă depășește ultima măsură a variației de acord (**Chord Variation**), se adaugă automat o măsură în plus (de exemplu, dacă o notă trece de finalul măsurii a patra într-un pattern de 4 măsuri, se va genera o variație de 5 măsuri). În acest caz, modifică valoarea **CV Length** pentru a reseta lungimea variației de acord. Nota care depășește va fi tăiată pentru a se încadra în noua lungime a secvenței.
+
+## Canale MIDI (MIDI channels)
+
+Când programezi o variație de acord (**Chord Variation**) pe un secvențiator extern, alocă fiecare track de stil (**Style track**) canalului MIDI corect (**In** și **Out**), conform tabelului următor.
+
+<div className="overflow-x-auto rounded-lg border border-neutral-200 dark:border-neutral-800 my-4">
+  <table className="min-w-full divide-y divide-neutral-200 dark:divide-neutral-800 text-sm text-left">
+    <thead className="bg-neutral-100 dark:bg-neutral-900 text-neutral-900 dark:text-neutral-100 font-semibold">
+      <tr>
+        <th scope="col" className="px-4 py-3">
+          Track de stil (Style Track)
+        </th>
+        <th scope="col" className="px-4 py-3 text-center">
+          Canal MIDI (MIDI Channel)
+        </th>
+      </tr>
+    </thead>
+    <tbody className="divide-y divide-neutral-200 dark:divide-neutral-800 bg-white dark:bg-neutral-950 text-neutral-800 dark:text-neutral-200">
+      <tr className="hover:bg-neutral-50 dark:hover:bg-neutral-900/60">
+        <td className="px-4 py-2.5">Bass (Bas)</td>
+        <td className="px-4 py-2.5 text-center font-mono">09</td>
+      </tr>
+      <tr className="hover:bg-neutral-50 dark:hover:bg-neutral-900/60">
+        <td className="px-4 py-2.5">Drum (Tobe)</td>
+        <td className="px-4 py-2.5 text-center font-mono">10</td>
+      </tr>
+      <tr className="hover:bg-neutral-50 dark:hover:bg-neutral-900/60">
+        <td className="px-4 py-2.5">Percussion (Percuție)</td>
+        <td className="px-4 py-2.5 text-center font-mono">11</td>
+      </tr>
+      <tr className="hover:bg-neutral-50 dark:hover:bg-neutral-900/60">
+        <td className="px-4 py-2.5">Accompaniment 1 (Acompaniament 1)</td>
+        <td className="px-4 py-2.5 text-center font-mono">12</td>
+      </tr>
+      <tr className="hover:bg-neutral-50 dark:hover:bg-neutral-900/60">
+        <td className="px-4 py-2.5">Accompaniment 2 (Acompaniament 2)</td>
+        <td className="px-4 py-2.5 text-center font-mono">13</td>
+      </tr>
+      <tr className="hover:bg-neutral-50 dark:hover:bg-neutral-900/60">
+        <td className="px-4 py-2.5">Accompaniment 3 (Acompaniament 3)</td>
+        <td className="px-4 py-2.5 text-center font-mono">14</td>
+      </tr>
+      <tr className="hover:bg-neutral-50 dark:hover:bg-neutral-900/60">
+        <td className="px-4 py-2.5">Accompaniment 4 (Acompaniament 4)</td>
+        <td className="px-4 py-2.5 text-center font-mono">15</td>
+      </tr>
+      <tr className="hover:bg-neutral-50 dark:hover:bg-neutral-900/60">
+        <td className="px-4 py-2.5">Accompaniment 5 (Acompaniament 5)</td>
+        <td className="px-4 py-2.5 text-center font-mono">16</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+Track-ul **Pad** trebuie alocat canalului MIDI **#10**.
+
+## Importarea unui fișier Standard MIDI într-o Variație de Acord (Chord Variation)
+
+1. Mergi la pagina **Style/Pad Record > Import/Export > Import SMF**.
+   <figure className="my-6 text-center">
+     <img
+       src="/images/pa4x/17-ediatre-style-pad/312-1.jpg"
+       alt="Mixer partide acompaniament Korg Pa4X"
+       className="mx-auto"
+     />
+   </figure>
+   Folosește parametrul **From Song** pentru a alege un fișier **MID** pe care
+   să îl imporți. Atinge butonul **Select** pentru a deschide selectorul de
+   fișiere.
+
+Pot fi încărcate doar fișiere Standard MIDI în **formatul 0**.
+
+3. Bifează caseta **Initialize** dacă vrei ca toate setările elementului de stil (**Style Element**) sau ale **Pad**-ului destinație (precum **Key/Chord**, **Chord Table**, **Sounds** etc.) să fie resetate la încărcarea fișierului SMF.
+   Este o idee bună să bifezi parametrul **Initialize** atunci când imporți prima variație de acord (**Chord Variation**) a unui **Style Element** sau **Pad**, iar apoi să îl debifezi la importarea următoarelor variații de acord. Astfel, parametrul inițial va fi resetat o singură dată.
+4. Folosește meniul pop-up **To Element/Chord Variation** pentru a alege o variație de acord (**Chord Variation**) destinație în cadrul unui **Style Element** sau **Pad**.
+5. După ce ai setat toți parametrii din această pagină, atinge butonul **Execute** pentru a importa fișierul Standard MIDI în variația de acord (**Chord Variation**) destinație.

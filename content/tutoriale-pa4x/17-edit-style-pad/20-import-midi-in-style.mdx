@@ -1,0 +1,243 @@
+---
+title: Importarea unui fișier Standard MIDI într-un Stil (Style)
+order: 20
+description: Importarea unui fișier Standard MIDI într-un Stil (Style)
+category: Editare style si pad
+---
+
+### Pregătirea unui fișier Standard MIDI „separat prin markere” („separated by markers”)
+
+Ca alternativă la importarea individuală a variațiilor de acord (**Chord Variations**), poți converti într-un stil (**Style**) un fișier Standard MIDI „separat prin markere”.
+Acesta este un singur fișier Standard MIDI care conține toate variațiile de acord (**Chord Variations**) și elementele de stil (**Style Elements** — de exemplu, _Variation 1_, _Variation 2_ etc.), fiecare fiind delimitat printr-un marker (aceleași evenimente folosite în modul **Song Play**).
+
+Se aplică toate regulile descrise în secțiunea dedicată importării unei variații de acord individuale.
+Track-urile de stil (**Style Tracks**) și canalele MIDI trebuie corelate conform tabelului anterior, respectând definiția standard a formatului de stil **KORG**.
+Track-urile și canalele MIDI care nu se regăsesc în lista menționată sunt ignorate în timpul procedurii de import.
+
+## Importarea unui fișier Standard MIDI într-un Stil (Style)
+
+1. Mergi la pagina **Style/Pad Record > Import/Export > Import SMF**.
+   <figure className="my-6 text-center">
+     <img
+       src="/images/pa4x/17-ediatre-style-pad/313-1.jpg"
+       alt="Mixer partide acompaniament Korg Pa4X"
+       className="mx-auto"
+     />
+   </figure>
+2. Folosește parametrul **From Song** pentru a alege un fișier **MID** pe care să îl imporți.
+   Atinge butonul **Select** pentru a deschide selectorul de fișiere.
+   Pot fi încărcate doar fișiere Standard MIDI în **formatul 0**.
+3. Bifează caseta **Initialize** dacă vrei ca toate setările elementului de stil (**Style Element**) sau ale **Pad**-ului destinație (precum **Key/Chord**, **Chord Table**, **Sounds** etc.) să fie resetate la încărcarea fișierului SMF.
+   Atunci când creezi un stil nou (**Style**), îți recomandăm să bifezi caseta **Initialize**.
+   Nu o bifa dacă fișierul SMF pe care îl încarci a fost exportat anterior dintr-un stil ce urmează să fie editat; în acest caz, este foarte important să păstrezi toate setările anterioare.
+4. După ce ai setat toți parametrii din această pagină, ține apăsat butonul **SHIFT** și atinge butonul **Execute** pentru a importa fișierul Standard MIDI.
+
+## Evenimente MIDI importate (Imported MIDI events)
+
+La import, sunt preluate doar evenimentele permise la înregistrare (conform tabelului).
+
+<div className="overflow-x-auto rounded-lg border border-neutral-200 dark:border-neutral-800 my-4">
+  <table className="min-w-full divide-y divide-neutral-200 dark:divide-neutral-800 text-sm text-left">
+    <thead className="bg-neutral-100 dark:bg-neutral-900 text-neutral-900 dark:text-neutral-100 font-semibold">
+      <tr>
+        <th scope="col" className="px-4 py-3">
+          Date MIDI înregistrate
+        </th>
+        <th scope="col" className="px-4 py-3 text-center">
+          CC#
+        </th>
+      </tr>
+    </thead>
+    <tbody className="divide-y divide-neutral-200 dark:divide-neutral-800 bg-white dark:bg-neutral-950 text-neutral-800 dark:text-neutral-200">
+      <tr className="hover:bg-neutral-50 dark:hover:bg-neutral-900/60">
+        <td className="px-4 py-2.5">Note On</td>
+        <td className="px-4 py-2.5 text-center font-mono"></td>
+      </tr>
+      <tr className="hover:bg-neutral-50 dark:hover:bg-neutral-900/60">
+        <td className="px-4 py-2.5">RX Noise On</td>
+        <td className="px-4 py-2.5 text-center font-mono"></td>
+      </tr>
+      <tr className="hover:bg-neutral-50 dark:hover:bg-neutral-900/60">
+        <td className="px-4 py-2.5">Pitch Bend</td>
+        <td className="px-4 py-2.5 text-center font-mono"></td>
+      </tr>
+      <tr className="hover:bg-neutral-50 dark:hover:bg-neutral-900/60">
+        <td className="px-4 py-2.5">Channel After Touch</td>
+        <td className="px-4 py-2.5 text-center font-mono"></td>
+      </tr>
+      <tr className="hover:bg-neutral-50 dark:hover:bg-neutral-900/60">
+        <td className="px-4 py-2.5">Modulație</td>
+        <td className="px-4 py-2.5 text-center font-mono">01</td>
+      </tr>
+      <tr className="hover:bg-neutral-50 dark:hover:bg-neutral-900/60">
+        <td className="px-4 py-2.5">Respirație (Breath)</td>
+        <td className="px-4 py-2.5 text-center font-mono">02</td>
+      </tr>
+      <tr className="hover:bg-neutral-50 dark:hover:bg-neutral-900/60">
+        <td className="px-4 py-2.5">Panoramare (Pan)</td>
+        <td className="px-4 py-2.5 text-center font-mono">10</td>
+      </tr>
+      <tr className="hover:bg-neutral-50 dark:hover:bg-neutral-900/60">
+        <td className="px-4 py-2.5">Expresie (Expression)</td>
+        <td className="px-4 py-2.5 text-center font-mono">11</td>
+      </tr>
+      <tr className="hover:bg-neutral-50 dark:hover:bg-neutral-900/60">
+        <td className="px-4 py-2.5">CC#12</td>
+        <td className="px-4 py-2.5 text-center font-mono">12</td>
+      </tr>
+      <tr className="hover:bg-neutral-50 dark:hover:bg-neutral-900/60">
+        <td className="px-4 py-2.5">CC#13</td>
+        <td className="px-4 py-2.5 text-center font-mono">13</td>
+      </tr>
+      <tr className="hover:bg-neutral-50 dark:hover:bg-neutral-900/60">
+        <td className="px-4 py-2.5">Ribbon</td>
+        <td className="px-4 py-2.5 text-center font-mono">16</td>
+      </tr>
+      <tr className="hover:bg-neutral-50 dark:hover:bg-neutral-900/60">
+        <td className="px-4 py-2.5">Damper (Hold 1)</td>
+        <td className="px-4 py-2.5 text-center font-mono">64</td>
+      </tr>
+      <tr className="hover:bg-neutral-50 dark:hover:bg-neutral-900/60">
+        <td className="px-4 py-2.5">
+          Rezonanță filtru (Filter Resonance / Harmonic Content)
+        </td>
+        <td className="px-4 py-2.5 text-center font-mono">71</td>
+      </tr>
+      <tr className="hover:bg-neutral-50 dark:hover:bg-neutral-900/60">
+        <td className="px-4 py-2.5">
+          Frecvență de tăiere filtru trece-jos (Low Pass Filter Cutoff /
+          Brightness)
+        </td>
+        <td className="px-4 py-2.5 text-center font-mono">74</td>
+      </tr>
+      <tr className="hover:bg-neutral-50 dark:hover:bg-neutral-900/60">
+        <td className="px-4 py-2.5">CC#80 (Sound Controller 1)</td>
+        <td className="px-4 py-2.5 text-center font-mono">80</td>
+      </tr>
+      <tr className="hover:bg-neutral-50 dark:hover:bg-neutral-900/60">
+        <td className="px-4 py-2.5">CC#81 (Sound Controller 2)</td>
+        <td className="px-4 py-2.5 text-center font-mono">81</td>
+      </tr>
+      <tr className="hover:bg-neutral-50 dark:hover:bg-neutral-900/60">
+        <td className="px-4 py-2.5">CC#82 (General Purpose #7)</td>
+        <td className="px-4 py-2.5 text-center font-mono">82</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+Anumiți controllere sunt resetate la finalul pattern-ului.
+
+Următoarele evenimente sunt eliminate din secvență și transferate automat în antetul (**header**) elementului de stil (**Style Element**) sau al **Pad**-ului în timpul procedurii de import:
+
+- **Time signature** (măsura muzicală — acest eveniment este obligatoriu)
+- **Control Change bundle #00-32** (Bank Select MSB/LSB)
+- **Program Change**
+
+Mesajele **Control Change #11 (Expression)**, **Control Change 00**, **Control Change 32** și **Program Change** trebuie plasate chiar la începutul fiecărei variații de acord (**Chord Variation**, pe _tick 0_).
+
+Atunci când nu sunt salvate în fișierul SMF, mesajele **Program Change**, **Control Change 00**, **11** și **32** pot fi programate ulterior în modul **Style Record**, folosind funcțiile de editare disponibile.
+
+## Convenții de denumire (Naming conventions)
+
+Structura de denumire pentru markerele din interiorul fișierului SMF este **„EnCVn”**, ale cărei componente individuale sunt prezentate în tabelul următor:
+
+<div className="overflow-x-auto rounded-lg border-2 border-neutral-300 dark:border-neutral-700 my-4 shadow-sm">
+  <table className="min-w-full border-collapse text-sm text-left">
+    <thead className="bg-neutral-100 dark:bg-neutral-900 text-neutral-900 dark:text-neutral-100 font-semibold">
+      <tr>
+        <th
+          scope="col"
+          className="px-4 py-3 text-center border-b-2 border-r border-neutral-300 dark:border-neutral-700 w-28"
+        >
+          Componentă
+        </th>
+        <th
+          scope="col"
+          className="px-4 py-3 border-b-2 border-neutral-300 dark:border-neutral-700"
+        >
+          Semnificație
+        </th>
+      </tr>
+    </thead>
+    <tbody className="bg-white dark:bg-neutral-950 text-neutral-800 dark:text-neutral-200">
+      <tr className="hover:bg-neutral-50 dark:hover:bg-neutral-900/60">
+        <td className="px-4 py-3 text-center font-mono font-bold border-b border-r border-neutral-300 dark:border-neutral-700">
+          E
+        </td>
+        <td className="px-4 py-3 border-b border-neutral-300 dark:border-neutral-700">
+          Element de stil (<strong>Style Element</strong>):{' '}
+          <code className="font-mono font-semibold">'v'</code> = Variation
+          (Variație), <code className="font-mono font-semibold">'i'</code> =
+          Intro, <code className="font-mono font-semibold">'f'</code> = Fill,{' '}
+          <code className="font-mono font-semibold">'e'</code> = Ending
+        </td>
+      </tr>
+      <tr className="hover:bg-neutral-50 dark:hover:bg-neutral-900/60">
+        <td className="px-4 py-3 text-center font-mono font-bold border-b border-r border-neutral-300 dark:border-neutral-700">
+          n
+        </td>
+        <td className="px-4 py-3 border-b border-neutral-300 dark:border-neutral-700">
+          Numărul elementului de stil (<strong>Style Element number</strong>):{' '}
+          <code className="font-mono font-semibold">'1'~'4'</code> pentru
+          Variations (Variații),{' '}
+          <code className="font-mono font-semibold">'1'~'2'</code> pentru toate
+          celelalte elemente de stil
+        </td>
+      </tr>
+      <tr className="hover:bg-neutral-50 dark:hover:bg-neutral-900/60">
+        <td className="px-4 py-3 text-center font-mono font-bold border-b border-r border-neutral-300 dark:border-neutral-700">
+          CV
+        </td>
+        <td className="px-4 py-3 border-b border-neutral-300 dark:border-neutral-700">
+          Variație de acord (<strong>Chord Variation</strong>):{' '}
+          <code className="font-mono font-semibold">'cv'</code> = Chord
+          Variation (nu sunt permise alte opțiuni)
+        </td>
+      </tr>
+      <tr className="hover:bg-neutral-50 dark:hover:bg-neutral-900/60">
+        <td className="px-4 py-3 text-center font-mono font-bold border-r border-neutral-300 dark:border-neutral-700">
+          n
+        </td>
+        <td className="px-4 py-3">
+          Numărul variației de acord (<strong>Chord Variation number</strong>):{' '}
+          <code className="font-mono font-semibold">1~6</code> pentru Variations
+          (Variații), <code className="font-mono font-semibold">1~2</code>{' '}
+          pentru toate celelalte elemente
+        </td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+Este obligatoriu să nu folosești litere mari în denumirile markerelor. Câteva
+exemple de nume valide:
+
+- **`i1cv2`** = Intro 1 – Chord Variation 2
+- **`v4cv3`** = Variation 4 – Chord Variation 3
+
+Exemple de nume neacceptate:
+
+- **`V1cv2`**, **`v1CV2`**, **`intro i1cv2`**, **`v1cv1 chorus`**
+
+### Ordinea variațiilor de acord (**Chord Variations**) din interiorul fișierului SMF nu este relevantă. Ele pot fi plasate liber în cadrul fișierului SMF.
+
+**Pad**-urile folosesc întotdeauna denumiri de tipul **`v1cvn`** (încep mereu cu **`v1`**).
+
+Mai jos găsești o captură de ecran a unui fișier de test creat în **Steinberg Cubase**, doar ca exemplu despre cum poate arăta un SMF separat prin markere. Ținând cont de analogiile dintre stațiile de lucru audio (DAW), aspectul nu va fi prea diferit în alte aplicații precum **Digital Performer**, **Logic Pro**, **Pro Tools** sau **Sonar**.
+
+<figure className="my-6 text-center">
+  <img
+    src="/images/pa4x/17-ediatre-style-pad/315-1.jpg"
+    alt="Mixer partide acompaniament Korg Pa4X"
+    className="mx-auto"
+  />
+</figure>
+
+## Importarea unui MIDI Groove într-un Stil (Style) sau Pad
+
+Poți importa un **MIDI Groove** creat prin operațiunea **Time Slicing** (din secțiunea **Sampling**).
+Importarea unui **MIDI Groove** este o etapă din procedura generală de creare a unui **Audio Groove** dintr-un eșantion audio (**audio sample**).
+
+### !!! SE VA DESCRIE IN CAPITOLELE VIITOARE
+
+{/* am ramas Exporting a Chord Variation .317 */}
