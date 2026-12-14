@@ -1,0 +1,35 @@
+---
+title: Exportarea unui stil într-un fișier Standard MIDI File „separat prin marcaje”
+order: 22
+description: Exportarea unui stil într-un fișier Standard MIDI File „separat prin marcaje”
+category: Editare style si pad
+---
+
+Ca alternativă la exportarea fiecărei variații de acord (**Chord Variation**) în fișiere **Standard MIDI File** individuale, poți exporta un întreg stil (**Style**) sub forma unui singur fișier **SMF** separat prin marcaje (**markers**) — adică un singur fișier SMF care conține toate variațiile de acord și elementele de stil (**Style Elements**: _Variation 1_, _Variation 2_ etc.), fiecare fiind delimitată de un marcaj (aceleași evenimente utilizate în modul **Song Play**).
+
+1. Accesează pagina **Style/Pad Record - Import/Export - Export SMF**.
+
+   <figure className="my-6 text-center">
+     <img
+       src="/images/pa4x/17-ediatre-style-pad/318-1.jpg"
+       alt="Mixer partide acompaniament Korg Pa4X"
+       className="mx-auto"
+     />
+   </figure>
+
+   Parametrul **To Song** (care nu poate fi editat) afișează numele fișierului
+   **Standard MIDI File** ce urmează să fie generat.
+
+2. Ține apăsat butonul **SHIFT** și atinge butonul **Execute** pentru a exporta fișierul în format **Standard MIDI File**.
+   Va apărea o fereastră standard de selectare a fișierelor.
+   Alege suportul de stocare și directorul dorit, apoi atinge **Save**.
+   Va apărea o casetă de dialog care îți permite să îi atribui un nume fișierului.
+
+Această operațiune va crea, pe suportul de stocare selectat, un fișier **SMF format 0 (Zero)**, care conține toate datele MIDI incluse în **Style**-ul sau **Pad**-ul selectat, fiecare **Chord Variation** începând de la un marker diferit (denumit conform convenției de denumire explicate în secțiunea **Import** de mai sus).
+
+Fiecare **Chord Variation** va include, chiar la început (**tick 0**), următoarele informații:
+
+- **Time Signature** (Măsura)
+- **Control Change bundle #00-32 (Bank Select MSB/LSB)**
+- **Program Change**
+- **Control Change #11 (Expression)**
